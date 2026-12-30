@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "create_frapple",
+  "version": "${version}",
+  "name": "Create: Frapple",
+  "description": "Frog-powered omnidirectional movement for Create. Wear a Frogport on your hand, hold right click and its slimy tongue does the rest.",
+  "authors": ["GalaxiHD"],
+  "license": "All Rights Reserved",
+  "icon": "create_frapple.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["net.galaxihd.create_frapple.CreateFrapple"],
+    "client": ["net.galaxihd.create_frapple.CreateFrappleClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "create": "*"
+  }
+}
