@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "net.galaxihd.create_frapple.foundation.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "AvatarRendererMixin",
+    "HumanoidModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

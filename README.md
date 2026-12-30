@@ -28,7 +28,9 @@ The mod jar is written to `build/libs/`.
 
 ## Known limitations of this port
 
-- Custom 3D tongue rendering, first-person arm poses, custom item renderer and crosshair are not ported (the item uses a normal 2D item model)
+- Crosshair is not ported
+- The custom tongue shader is not ported; the tongue uses the normal entity cutout render type
+- Dyed colours on the 3D item tip and glove are not ported (the tongue and 2D item still dye)
 - Tooltips are not ported
 - Create chain conveyor riding integration is disabled
 - Sable / Create Aeronautics compatibility is stubbed (the Frappleman advancement is removed)

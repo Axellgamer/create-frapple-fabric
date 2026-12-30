@@ -12,6 +12,9 @@
     "main": ["net.galaxihd.create_frapple.CreateFrapple"],
     "client": ["net.galaxihd.create_frapple.CreateFrappleClient"]
   },
+  "mixins": [
+    "create_frapple.mixins.json"
+  ],
   "depends": {
     "fabricloader": ">=0.18.0",
     "minecraft": "~26.3",

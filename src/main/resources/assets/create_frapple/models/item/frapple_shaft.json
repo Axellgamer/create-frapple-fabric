@@ -1,0 +1,77 @@
+{
+ "textures": {
+  "cog": "create_frapple:item/cog",
+  "particle": "create_frapple:item/cog"
+ },
+ "elements": [
+  {
+   "name": "shaft",
+   "from": [
+    7.5,
+    14,
+    8.5
+   ],
+   "to": [
+    8.5,
+    15,
+    11.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      9,
+      1,
+      11,
+      3
+     ],
+     "texture": "#cog"
+    },
+    "south": {
+     "uv": [
+      9,
+      1,
+      11,
+      3
+     ],
+     "texture": "#cog"
+    },
+    "east": {
+     "uv": [
+      9,
+      1,
+      11,
+      3
+     ],
+     "texture": "#cog"
+    },
+    "west": {
+     "uv": [
+      9,
+      1,
+      11,
+      3
+     ],
+     "texture": "#cog"
+    },
+    "up": {
+     "uv": [
+      9,
+      1,
+      11,
+      3
+     ],
+     "texture": "#cog"
+    },
+    "down": {
+     "uv": [
+      9,
+      1,
+      11,
+      3
+     ],
+     "texture": "#cog"
+    }
+   }
+  }
+ ]
+}
