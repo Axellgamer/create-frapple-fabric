@@ -163,7 +163,7 @@ final class Drape {
          if (!shape.isEmpty()) {
             for (AABB part : shape.toAabbs()) {
                AABB box = part.move(pos).inflate(0.0625);
-               double[] x = slab(a.x, b.x, box.maxX * 0 + box.minX, box.maxX);
+               double[] x = slab(a.x, b.x, box.minX, box.maxX);
                double[] z = slab(a.z, b.z, box.minZ, box.maxZ);
                double in = Math.max(0.0, Math.max(x[0], z[0]));
                double exit = Math.min(1.0, Math.min(x[1], z[1]));
