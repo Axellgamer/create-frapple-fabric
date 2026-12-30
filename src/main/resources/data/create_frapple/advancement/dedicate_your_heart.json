@@ -1,0 +1,23 @@
+{
+	"parent": "create_frapple:tongue_in_cheek",
+	"display": {
+		"icon": {
+			"id": "create_frapple:dedicate_your_heart"
+		},
+		"title": {
+			"translate": "advancement.create_frapple.dedicate_your_heart"
+		},
+		"description": {
+			"translate": "advancement.create_frapple.dedicate_your_heart.desc"
+		},
+		"frame": "task",
+		"show_toast": true,
+		"announce_to_chat": true,
+		"hidden": false
+	},
+	"criteria": {
+		"done": {
+			"trigger": "minecraft:impossible"
+		}
+	}
+}
