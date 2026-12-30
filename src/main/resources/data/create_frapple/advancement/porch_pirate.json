@@ -1,0 +1,23 @@
+{
+	"parent": "create_frapple:tongue_in_cheek",
+	"display": {
+		"icon": {
+			"id": "create:rare_creeper_package"
+		},
+		"title": {
+			"translate": "advancement.create_frapple.porch_pirate"
+		},
+		"description": {
+			"translate": "advancement.create_frapple.porch_pirate.desc"
+		},
+		"frame": "goal",
+		"show_toast": true,
+		"announce_to_chat": true,
+		"hidden": false
+	},
+	"criteria": {
+		"done": {
+			"trigger": "minecraft:impossible"
+		}
+	}
+}
