@@ -1,0 +1,21 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "key": {
+    "A": "create:andesite_alloy",
+    "C": "create:cogwheel",
+    "G": "create:goggles",
+    "P": "create:precision_mechanism",
+    "H": "minecraft:iron_chain",
+    "F": "create:package_frogport",
+    "S": "#c:slime_balls"
+  },
+  "pattern": [
+    "AACG",
+    "PHFS"
+  ],
+  "result": {
+    "id": "create_frapple:frapple",
+    "count": 1
+  }
+}
