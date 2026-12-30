@@ -1,0 +1,30 @@
+{
+	"parent": "create:frogport",
+	"display": {
+		"icon": {
+			"id": "create_frapple:frapple"
+		},
+		"title": {
+			"translate": "advancement.create_frapple.tongue_in_cheek"
+		},
+		"description": {
+			"translate": "advancement.create_frapple.tongue_in_cheek.desc"
+		},
+		"frame": "task",
+		"show_toast": true,
+		"announce_to_chat": true,
+		"hidden": false
+	},
+	"criteria": {
+		"done": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "create_frapple:frapple"
+					}
+				]
+			}
+		}
+	}
+}
